@@ -1,0 +1,11 @@
+# Welcome to the SimpleSecureChat-Server wiki!
+### Here you can get information on the SimpleSecureChat Server!
+## Server:
+ [Configuring the Server](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Configuration)
+
+ [Building the Server](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Building)
+ 
+ [Server Control](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Control)
+
+## Miscellaneous
+ [Heap Management & Overflow Protection](https://github.com/kping0/SimpleSecureChat-Server/wiki/Protected-Heap-Allocation-Functions)
