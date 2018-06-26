@@ -2,14 +2,14 @@
 ## Configuration
 #### The server has the option to use protected heap allocation functions. 
 
-These functions (declared in "headers/protected_malloc.h") are called sscs_cmalloc() and sscs_cfree(). However, to allow flexibility in configuration, they are defined as cmalloc() and cfree() (as seen here).
+These functions (declared in "include/protected_malloc.h") are called sscs_cmalloc() and sscs_cfree(). However, to allow flexibility in configuration, they are defined as cmalloc() and cfree() (as seen here).
 
     /* protected_malloc.h */
     #define cmalloc(size) sscs_cmalloc(size,__FILE__,__LINE__) 
     #define cfree(ptr) sscs_cfree(ptr,__FILE__,__LINE__)
 
 
-However, if a user does not want his server/client using protected allocation functions, he can comment out the SSCS_CUSTOM_MALLOC definition, which binds cmalloc() and cfree() to calloc() and free() (system specific). 
+However, if a user does not want his server using protected allocation functions, he can comment out the SSCS_CUSTOM_MALLOC definition, which binds cmalloc() and cfree() to calloc() and free() (system specific). 
 
     /* settings.h */
     // #define SSCS_CUSTOM_MALLOC 
