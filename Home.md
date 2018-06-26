@@ -1,7 +1,7 @@
 # Welcome to the SimpleSecureChat-Server wiki!
 ### Here you can get information on the SimpleSecureChat Server!
 ## Server:
- [Configuring the Server](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Configuration)
+ [Configuring the Server](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Compile-Settings)
 
  [Building the Server](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Building)
  
