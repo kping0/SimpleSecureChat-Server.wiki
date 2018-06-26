@@ -20,6 +20,6 @@ Getting these dependencies varies across distributions.
     
 To build the server, run
 
-   ./configure && make && sudo make install 
+    ./configure && make && sudo make install 
 
 
