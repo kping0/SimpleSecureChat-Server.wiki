@@ -16,7 +16,7 @@ You can change the config by hand, but it is not very user friendly because all 
 You specify the type of data stored with the label ( Integer[int], String[str], Data File[data] ) or the unset option to remove the label and its data from the configuration.
 
 ## Standard dynamic Variables
-### These are the names of the labels that SSCS reads from the configuration and their usages.
+### These are the names of the labels that SSCS reads from the config and their usages.
 
 #### SSCS_LOGFILE
 Type: [str]. Usage: Path to logfile (DEFAULT ~/.sscs_conf/ssc_server.log). To change:
