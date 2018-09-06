@@ -46,8 +46,20 @@ Type: [str]. Usage: IP-Address / domain-name for Mysql-Server. To change:
 #### SSCDB_USR
 Type: [str]. Usage: Username to login to Mysql-Server SSCDB_SRV. To change:
 
-   ssc_server_config str SSCDB_USR [username]
+    ssc_server_config str SSCDB_USR [username]
 
+#### SSCDB_PASS
+Type: [str]. Usage: Password that goes along with SSCDB_USR to login to SSCDB_SRV. To change:
+
+    ssc_server_config str SSCDB_PASS [password]
+
+#### SSCS_LOGTOFILE
+Type: [int]. Usage: Integer that determines if SSCS outputs to (STDOUT & STDERR) OR SSCS_LOGFILE. To change:
+
+    ssc_server_config int SSCS_LOGTOFILE [1 OR 0]
+
+## Further questions
+### Please mail any questions you have to kping0@protonmail.com or open an issue on github.
 
 
 
