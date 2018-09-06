@@ -7,5 +7,7 @@
  
  [Server Control](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Control)
 
+ [Creating a Keypair](https://github.com/kping0/SimpleSecureChat-Server/wiki/Server-Creating-a-Keypair)
+
 ## Miscellaneous
  [Heap Management & Overflow Protection](https://github.com/kping0/SimpleSecureChat-Server/wiki/Protected-Heap-Allocation-Functions)
