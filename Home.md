@@ -14,4 +14,4 @@
 ## Miscellaneous
  [Heap Management & Overflow Protection](https://github.com/kping0/SimpleSecureChat-Server/wiki/Protected-Heap-Allocation-Functions)
 ## Help
-### Please mail any questions or issues to kping0@protonmail.com or open an issue on github.
+### Please mail any questions or issues to afa02@pm.me or open an issue on github.
